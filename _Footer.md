@@ -1,0 +1,1 @@
+_Copyright © 2018 ~ 2023 Takayuki, Kamiyama._
